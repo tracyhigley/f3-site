@@ -4,6 +4,28 @@ import { getCurrentFire, googleCalendarUrl } from '../../lib/currentFire';
 
 export const dynamic = 'force-dynamic';
 
+export const metadata = {
+  title: 'Fire | F3 Hamburg – The Grill',
+  description: 'Join F3 Hamburg for our monthly Fellowship & Faith gathering around the fire.',
+  openGraph: {
+    title: 'Fire | F3 Hamburg – The Grill',
+    description: 'Join F3 Hamburg for our monthly Fellowship & Faith gathering around the fire.',
+    url: '/fire',
+    siteName: 'F3 Hamburg – The Grill',
+    type: 'website',
+    images: [{
+      url: 'https://niuixeomaexekptkamcn.supabase.co/storage/v1/object/public/recap-photos/site/fire-hero-v2.webp',
+      alt: 'F3 Hamburg – The Grill Fire event',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Fire | F3 Hamburg – The Grill',
+    description: 'Join F3 Hamburg for our monthly Fellowship & Faith gathering around the fire.',
+    images: ['https://niuixeomaexekptkamcn.supabase.co/storage/v1/object/public/recap-photos/site/fire-hero-v2.webp'],
+  },
+};
+
 export default async function Fire() {
   const fire = await getCurrentFire();
   const { data: rsvps } = await supabase
