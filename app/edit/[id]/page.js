@@ -5,6 +5,7 @@ import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { supabase } from '../../../lib/supabaseClient';
 import MultiSelect from '../../../components/MultiSelect';
+import BackblastTextarea from '../../../components/BackblastTextarea';
 import FormattedText from '../../../components/FormattedText';
 
 async function convertToJpeg(file) {
@@ -259,17 +260,17 @@ export default function EditRecap() {
 
           <div>
             <label>Quick description of the beatdown, or a fun story or comment</label>
-            <textarea value={form.intro} onChange={(e) => update('intro', e.target.value)} />
+            <BackblastTextarea value={form.intro} onChange={(e) => update('intro', e.target.value)} />
           </div>
 
           <div>
             <label>Warmup</label>
-            <textarea value={form.warmup} onChange={(e) => update('warmup', e.target.value)} />
+            <BackblastTextarea value={form.warmup} onChange={(e) => update('warmup', e.target.value)} />
           </div>
 
           <div>
             <label>The Thang</label>
-            <textarea rows={15} value={form.thang} onChange={(e) => update('thang', e.target.value)} />
+            <BackblastTextarea rows={15} value={form.thang} onChange={(e) => update('thang', e.target.value)} />
             {form.thang && form.thang.trim() && (
               <div className="thang-preview">
                 <p className="thang-preview-label">Preview (how it will look when posted)</p>
@@ -280,17 +281,17 @@ export default function EditRecap() {
 
           <div>
             <label>Mary</label>
-            <textarea value={form.mary} onChange={(e) => update('mary', e.target.value)} />
+            <BackblastTextarea value={form.mary} onChange={(e) => update('mary', e.target.value)} />
           </div>
 
           <div>
             <label>Announcements</label>
-            <textarea value={form.announcements} onChange={(e) => update('announcements', e.target.value)} />
+            <BackblastTextarea value={form.announcements} onChange={(e) => update('announcements', e.target.value)} />
           </div>
 
           <div>
             <label>COT</label>
-            <textarea value={form.cot} onChange={(e) => update('cot', e.target.value)} />
+            <BackblastTextarea value={form.cot} onChange={(e) => update('cot', e.target.value)} />
           </div>
         </div>
 

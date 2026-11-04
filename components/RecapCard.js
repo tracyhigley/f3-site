@@ -73,7 +73,7 @@ export default function RecapCard({ recap: r, peopleMap, editable = false }) {
         </p>
       )}
 
-      {r.intro && <p className="intro-text">{r.intro}</p>}
+      {r.intro && <FormattedText text={r.intro} className="intro-text" />}
       <h3 className="beatdown-heading">Beatdown</h3>
       <Section label="Warmup" text={r.warmup} />
       <Section label="The Thang" text={r.thang} />
