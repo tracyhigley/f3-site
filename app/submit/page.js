@@ -229,7 +229,7 @@ export default function SubmitRecap() {
           </div>
 
           <div>
-            <label>Warmup</label>
+            <label>Warm-a-Rama</label>
             <BackblastTextarea value={form.warmup} onChange={(e) => update('warmup', e.target.value)} />
           </div>
 
